@@ -1,0 +1,157 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>إشارة — شاشة الترحيب</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#2F5BD3',
+        'on-primary': '#FFFFFF',
+        'deep-pink': '#B83272',
+        'on-deep-pink': '#FFFFFF',
+        'soft-pink': '#F6A5C6',
+        'on-soft-pink': '#1E2150',
+        'powder-blue': '#BFD7FF',
+        'on-powder-blue': '#1E2150',
+        'surface': '#FFF8FB',
+        'surface-container-low': '#FEFBFF',
+        'surface-container': '#EFF0FF',
+        'surface-container-pink': '#FFECF0',
+        'surface-card': '#FFFFFF',
+        'on-surface': '#1E2150',
+        'on-surface-variant': '#3F4273',
+        'outline': '#7073A7',
+        'outline-variant': '#E0E1F2',
+        'success': '#1B7A4B',
+        'on-success': '#FFFFFF',
+        'success-container': '#E6F5ED',
+        'on-success-container': '#0E4D2E',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Aref Ruqaa"', 'sans-serif'],
+        'headline': ['"Aref Ruqaa"', 'sans-serif'],
+        'title': ['"Tajawal"', 'sans-serif'],
+        'body': ['"Tajawal"', 'sans-serif'],
+        'label': ['"Tajawal"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '64px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '46px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '48px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'word-reveal': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'word-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'word-reveal': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&amp;family=Tajawal:wght@400;500;700&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-powder-blue selection:text-on-surface">
+
+  <div class="relative min-h-[884px] w-full max-w-md mx-auto overflow-hidden bg-surface flex flex-col justify-between px-page-margin py-10" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Subtle background calligraphic curves -->
+    <svg aria-hidden="true" class="pointer-events-none absolute -top-10 -left-12 w-72 h-72 text-soft-pink opacity-20 z-0" viewBox="0 0 260 260" fill="none">
+      <path d="M24 190 C 60 110, 145 140, 175 65 C 195 18, 230 22, 244 46" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+      <path d="M12 225 C 72 155, 162 178, 208 92" stroke="#BFD7FF" stroke-width="2" stroke-linecap="round"></path>
+    </svg>
+
+    <svg aria-hidden="true" class="pointer-events-none absolute -bottom-12 -right-10 w-72 h-72 text-powder-blue opacity-25 z-0" viewBox="0 0 280 280" fill="none">
+      <path d="M30 245 C 85 190, 130 220, 190 155 C 235 106, 240 60, 265 35" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+      <path d="M70 262 C 130 225, 175 232, 232 170" stroke="#F6A5C6" stroke-width="2" stroke-linecap="round"></path>
+    </svg>
+
+    <!-- Top spacer for vertical balance -->
+    <div class="relative z-10 h-6" aria-hidden="true"></div>
+
+    <!-- Center Brand Mark + Wordmark -->
+    <main class="relative z-10 flex flex-col items-center text-center gap-gutter-xl my-auto">
+
+      <!-- App Icon Container (Option 1 Calligraphic Hand) -->
+      <div class="p-1.5 rounded-xl bg-gradient-to-br from-primary to-deep-pink shadow-[0_20px_48px_rgba(47,91,211,0.18)]">
+        <div class="w-28 h-28 rounded-lg bg-surface-card flex items-center justify-center">
+          <svg class="w-20 h-20" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="splash-logo-grad" x1="10" y1="54" x2="54" y2="10" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#2F5BD3"></stop>
+                <stop offset="100%" stop-color="#B83272"></stop>
+              </linearGradient>
+            </defs>
+            <path d="M 20 56 C 20 46, 14 40, 11 33 C 9 28, 14 25, 17 30 L 21 37 C 21 26, 20 15, 22 11 C 24 8, 27 10, 27 16 L 27 32 C 28 20, 29 9, 32 7 C 35 6, 36 10, 36 17 L 35 32 C 37 21, 39 12, 42 11 C 45 10, 46 15, 45 22 L 42 35 C 45 27, 49 21, 52 21 C 55 21, 55 26, 51 35 C 48 44, 43 51, 35 55" stroke="url(#splash-logo-grad)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </div>
+      </div>
+
+      <!-- App Name & Subtitle -->
+      <div class="flex flex-col items-center gap-gutter-sm">
+        <h1 data-design-text-token="display-lg" class="font-display text-display-lg text-on-surface leading-tight">إشارة</h1>
+        <p data-design-text-token="title-md" class="font-body text-title-md text-on-surface-variant">لغة الإشارة المصرية</p>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty max-w-xs mt-1">
+          ترجمة فورية للغة الإشارة المصرية بكلمات واضحة ومباشرة
+        </p>
+      </div>
+
+    </main>
+
+    <!-- Bottom Loading Indicator & Privacy Footnote -->
+    <footer class="relative z-10 flex flex-col items-center gap-gutter-md">
+      <div class="w-full max-w-xs flex flex-col items-center gap-gutter-sm">
+        <div class="w-44 h-1.5 rounded-full bg-surface-container overflow-hidden" role="progressbar" aria-label="جاري تجهيز نموذج التعرف" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100">
+          <div class="h-full w-2/3 rounded-full bg-gradient-to-l from-primary to-deep-pink"></div>
+        </div>
+        <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface-variant text-center">جاري تجهيز الكاميرا ونموذج التعرف…</span>
+      </div>
+
+      <a href="../onboarding-guide/OnboardingGuide.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-48 inline-flex items-center justify-center gap-2 min-h-[48px] px-6 py-3 rounded-full bg-primary text-on-primary font-body text-title-md shadow-[0_8px_20px_rgba(47,91,211,0.22)] hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+        <span data-design-text-token="title-md">ابدأ</span>
+      </a>
+
+      <p data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface-variant text-center">
+        يعمل محلياً على جهازك • الفيديو مش بيترفع على أي سحابة
+      </p>
+    </footer>
+
+  </div>
+
+
+
+</body></html>

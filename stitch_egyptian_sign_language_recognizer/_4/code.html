@@ -1,0 +1,188 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>إشارة — إزاي تستخدم التطبيق</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#2F5BD3',
+        'on-primary': '#FFFFFF',
+        'deep-pink': '#B83272',
+        'on-deep-pink': '#FFFFFF',
+        'soft-pink': '#F6A5C6',
+        'on-soft-pink': '#1E2150',
+        'powder-blue': '#BFD7FF',
+        'on-powder-blue': '#1E2150',
+        'surface': '#FFF8FB',
+        'surface-container-low': '#FEFBFF',
+        'surface-container': '#EFF0FF',
+        'surface-container-pink': '#FFECF0',
+        'surface-card': '#FFFFFF',
+        'on-surface': '#1E2150',
+        'on-surface-variant': '#3F4273',
+        'outline': '#7073A7',
+        'outline-variant': '#E0E1F2',
+        'success': '#1B7A4B',
+        'on-success': '#FFFFFF',
+        'success-container': '#E6F5ED',
+        'on-success-container': '#0E4D2E',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Aref Ruqaa"', 'sans-serif'],
+        'headline': ['"Aref Ruqaa"', 'sans-serif'],
+        'title': ['"Tajawal"', 'sans-serif'],
+        'body': ['"Tajawal"', 'sans-serif'],
+        'label': ['"Tajawal"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '64px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '46px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '48px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'word-reveal': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'word-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'word-reveal': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&amp;family=Tajawal:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-powder-blue selection:text-on-surface">
+
+  <div class="relative min-h-[884px] w-full max-w-md mx-auto overflow-hidden bg-surface flex flex-col justify-between" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Subtle background calligraphic curves -->
+    <svg aria-hidden="true" class="pointer-events-none absolute -top-8 -left-12 w-64 h-64 text-soft-pink opacity-20 z-0" viewBox="0 0 260 260" fill="none">
+      <path d="M24 190 C 60 110, 145 140, 175 65 C 195 18, 230 22, 244 46" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+      <path d="M12 225 C 72 155, 162 178, 208 92" stroke="#BFD7FF" stroke-width="2" stroke-linecap="round"></path>
+    </svg>
+
+    <svg aria-hidden="true" class="pointer-events-none absolute -bottom-10 -right-10 w-72 h-72 text-powder-blue opacity-25 z-0" viewBox="0 0 280 280" fill="none">
+      <path d="M30 245 C 85 190, 130 220, 190 155 C 235 106, 240 60, 265 35" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+      <path d="M70 262 C 130 225, 175 232, 232 170" stroke="#F6A5C6" stroke-width="2" stroke-linecap="round"></path>
+    </svg>
+
+    <main class="relative z-10 flex flex-col gap-gutter-xl px-page-margin py-6 flex-1 justify-between">
+
+      <!-- Header -->
+      <header class="flex flex-col gap-1 text-center pt-2">
+        <h1 data-design-text-token="headline-lg-mobile" class="font-display text-headline-lg-mobile text-on-surface leading-tight">إزاي تستخدم التطبيق</h1>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">أربع خطوات بسيطة لأوضح تعرف على الإشارات</p>
+      </header>
+
+      <!-- Four Illustrated Tips -->
+      <section aria-label="نصائح الاستخدام" class="flex flex-col gap-gutter-md">
+
+        <!-- Tip 1: Good front lighting -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-xl bg-surface-card p-3.5 shadow-[0_8px_28px_rgba(30,33,80,0.05)] border border-outline-variant flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDSh3ghOY55r5bQZb4GhZfSe2nCQUudwVIN4BkfWh8j0_fBL1x1mXl13drOvgq0X7RaS5Mx0rwhPQ98UV8QwwVkA8gInMdryeVIq6ezW3v-Lo4zrxCt9G0IxUKED2c_K-l2RTS1gn3zzWfDZb4G243pQKmt2PSTheaVwjB-KUH8GKB1WHn_Rm8FK8_FciT_pzEiQ7YAPtHQarfboXB6eo6t4m6cwfid1DYKipGzPbaojMuPd4sbwQ" alt="توضيح الإضاءة الأمامية الجيدة" class="w-20 h-20 rounded-lg object-cover shrink-0 bg-surface-container">
+          <div class="flex flex-col gap-0.5">
+            <h2 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">إضاءة أمامية كويسة</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">خلّي النور قدّامك عشان وشك وإيديك يبانوا بوضوح.</p>
+            <p dir="ltr" data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface-variant text-right">Good front lighting</p>
+          </div>
+        </article>
+
+        <!-- Tip 2: Both hands inside the frame -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-xl bg-surface-card p-3.5 shadow-[0_8px_28px_rgba(30,33,80,0.05)] border border-outline-variant flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBD-gmklsv6HpbRz2_Qla6DWpEtCsTY1sep9KzkFI1sxYFC9wPgTNNQVLD_xkEm2olCc95-81WVjotw8SrHmCovuhjivPBuISrd_pVEpM0HWPBF7IVcpVulFrobs0mTTEK8fDolLobJM_-7xPwIhzVENlVFqyc_T8OkHhPRa12Div_U0wQAjjkIYkmsaxHU213-BUdP8sDsD_R6le06dSV6DPRsXpUBgQe0rY9elz86rRtSpLtf6WBdkQg" alt="توضيح وجود اليدين داخل إطار الكاميرا" class="w-20 h-20 rounded-lg object-cover shrink-0 bg-surface-container">
+          <div class="flex flex-col gap-0.5">
+            <h2 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">إيديك الاتنين جوا الإطار</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">اتأكد إن إيديك ووشك في نص الكاميرا دايماً.</p>
+            <p dir="ltr" data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface-variant text-right">Keep both hands inside the frame</p>
+          </div>
+        </article>
+
+        <!-- Tip 3: Plain background -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-xl bg-surface-card p-3.5 shadow-[0_8px_28px_rgba(30,33,80,0.05)] border border-outline-variant flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBIPnyZtovyHY6y7VdEDK5da1I_API2kUY9IUi0gv59bQN4IlNgKYQsP0IQO9NVoHNx0Gzwhm9laQqWKCdGyqGdXBASH-6wpug0tSkJ5WF-g0c-pwksPf0Nr4RIfjt0CJAPfN7G_iLUKExPSSTKliIQloRZJxCd2WvS2Rx5XUvYv7D693YRqQQGrZzeGXZoPCUz8VgkwDpkDC3wqcve_q_IypeRTqm7P8998KngEAVOr-oa4VlWp2oRmjE82IoGZw" alt="توضيح الخلفية السادة الهادئة" class="w-20 h-20 rounded-lg object-cover shrink-0 bg-surface-container">
+          <div class="flex flex-col gap-0.5">
+            <h2 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">خلفية سادة وهادية</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">ابعد عن الزحمة أو الحركة الكتير وراك.</p>
+            <p dir="ltr" data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface-variant text-right">Use a plain background</p>
+          </div>
+        </article>
+
+        <!-- Tip 4: Short pause between signs -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-xl bg-surface-card p-3.5 shadow-[0_8px_28px_rgba(30,33,80,0.05)] border border-outline-variant flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOcCWKtdoc-mnzMyvPX6AZTjMDvtXPdLhePvAc9DRVSwbjlHR6CNDYTirlpO0Q2wdOSFud2rNIGkDixeQTHX0vmJA_DH_00Wbk55Y3JOFS-HosItqsLq-Ly9ZLsoNlVMcyIX-vAY3Ni5hpMYzIRquLHLskNyr-bXfFw9PtBICNaItWXrUfm4gQSuq7Ha3W47rFwHRgF9ROKdojNz_YjUmVuEYCD_PddZIhRyvvi8PVd_W_3KvdmQMo1rc" alt="توضيح التوقف القصير بين الإشارات" class="w-20 h-20 rounded-lg object-cover shrink-0 bg-surface-container">
+          <div class="flex flex-col gap-0.5">
+            <h2 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">وقفة قصيرة بين الإشارات</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">خد ثانية راحة بين كل إشارة والتانية.</p>
+            <p dir="ltr" data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface-variant text-right">Short pause between signs</p>
+          </div>
+        </article>
+
+      </section>
+
+      <!-- Privacy Note + Primary Action -->
+      <footer class="flex flex-col gap-gutter-md pt-2">
+        <div class="flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-surface-container text-on-surface border border-outline-variant">
+          <span class="material-symbols-outlined text-[18px] text-primary shrink-0" aria-hidden="true">lock</span>
+          <span data-design-text-token="label-md" class="font-body text-label-md">الفيديو مش بيترفع على أي سحابة</span>
+        </div>
+
+        <!-- COMPONENT: button-primary -->
+        <a href="../main-recognition/MainRecognition.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center min-h-[52px] px-6 py-3.5 rounded-full bg-primary text-on-primary font-body text-title-md shadow-[0_10px_24px_rgba(47,91,211,0.24)] hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 active:scale-[0.98] transition-transform duration-state-change ease-state-change">
+          <span data-design-text-token="title-md">ابدأ</span>
+        </a>
+      </footer>
+
+    </main>
+  </div>
+
+
+
+</body></html>

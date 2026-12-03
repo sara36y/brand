@@ -1,0 +1,257 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>إشارة — لغة الإشارة المصرية (سطح المكتب)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#2F5BD3',
+        'on-primary': '#FFFFFF',
+        'deep-pink': '#B83272',
+        'on-deep-pink': '#FFFFFF',
+        'soft-pink': '#F6A5C6',
+        'on-soft-pink': '#1E2150',
+        'powder-blue': '#BFD7FF',
+        'on-powder-blue': '#1E2150',
+        'surface': '#FFF8FB',
+        'surface-container-low': '#FEFBFF',
+        'surface-container': '#EFF0FF',
+        'surface-container-pink': '#FFECF0',
+        'surface-card': '#FFFFFF',
+        'on-surface': '#1E2150',
+        'on-surface-variant': '#3F4273',
+        'outline': '#7073A7',
+        'outline-variant': '#E0E1F2',
+        'success': '#1B7A4B',
+        'on-success': '#FFFFFF',
+        'success-container': '#E6F5ED',
+        'on-success-container': '#0E4D2E',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Aref Ruqaa"', 'sans-serif'],
+        'headline': ['"Aref Ruqaa"', 'sans-serif'],
+        'title': ['"Tajawal"', 'sans-serif'],
+        'body': ['"Tajawal"', 'sans-serif'],
+        'label': ['"Tajawal"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '64px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '46px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '48px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'word-reveal': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'word-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'word-reveal': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&amp;family=Tajawal:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-powder-blue selection:text-on-surface">
+
+  <div class="relative min-h-[1024px] w-full overflow-hidden bg-surface flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Subtle background calligraphic curves (low opacity, never covering camera or text) -->
+    <svg aria-hidden="true" class="pointer-events-none absolute -top-10 -left-10 w-80 h-80 text-soft-pink opacity-20 z-0" viewBox="0 0 260 260" fill="none">
+      <path d="M24 190 C 60 110, 145 140, 175 65 C 195 18, 230 22, 244 46" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+      <path d="M12 225 C 72 155, 162 178, 208 92" stroke="#BFD7FF" stroke-width="2" stroke-linecap="round"></path>
+    </svg>
+
+    <svg aria-hidden="true" class="pointer-events-none absolute -bottom-12 -right-12 w-96 h-96 text-powder-blue opacity-25 z-0" viewBox="0 0 280 280" fill="none">
+      <path d="M30 245 C 85 190, 130 220, 190 155 C 235 106, 240 60, 265 35" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+      <path d="M70 262 C 130 225, 175 232, 232 170" stroke="#F6A5C6" stroke-width="2" stroke-linecap="round"></path>
+    </svg>
+
+    <!-- Main Desktop Shell (fits cleanly within 1440x900 without scrolling) -->
+    <div class="relative z-10 w-full max-w-7xl mx-auto px-8 py-6 flex flex-col gap-gutter-xl flex-1 justify-center">
+
+      <!-- 1. Header -->
+      <header class="flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-3.5">
+          <svg class="w-11 h-11 shrink-0" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="hdr-logo-grad" x1="10" y1="54" x2="54" y2="10" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#2F5BD3"></stop>
+                <stop offset="100%" stop-color="#B83272"></stop>
+              </linearGradient>
+            </defs>
+            <path d="M 20 56 C 20 46, 14 40, 11 33 C 9 28, 14 25, 17 30 L 21 37 C 21 26, 20 15, 22 11 C 24 8, 27 10, 27 16 L 27 32 C 28 20, 29 9, 32 7 C 35 6, 36 10, 36 17 L 35 32 C 37 21, 39 12, 42 11 C 45 10, 46 15, 45 22 L 42 35 C 45 27, 49 21, 52 21 C 55 21, 55 26, 51 35 C 48 44, 43 51, 35 55" stroke="url(#hdr-logo-grad)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <div class="flex flex-col">
+            <h1 data-design-text-token="headline-lg" class="font-display text-headline-lg text-on-surface leading-none">إشارة</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant mt-1">لغة الإشارة المصرية</p>
+          </div>
+        </div>
+
+        <!-- Connection Pill -->
+        <div class="inline-flex items-center gap-2 min-h-[40px] px-4 py-2 rounded-full bg-success-container text-on-success-container border border-outline-variant shadow-sm" role="status" aria-live="polite">
+          <span class="material-symbols-outlined text-[18px] text-success" aria-hidden="true">check_circle</span>
+          <span data-design-text-token="label-md" class="font-body text-label-md">متصل</span>
+        </div>
+      </header>
+
+      <!-- 2-Column RTL Workspace: 60% Camera on Right (first grid track), 40% Stacked Results on Left -->
+      <main class="grid grid-cols-1 lg:grid-cols-[3fr_2fr] gap-gutter-xl items-stretch">
+
+        <!-- RIGHT COLUMN (~60%): Large Camera Preview Card (4:3) -->
+        <section aria-label="معاينة الكاميرا" class="flex flex-col justify-center">
+          <div class="p-1 rounded-xl bg-gradient-to-br from-powder-blue via-soft-pink to-powder-blue shadow-[0_14px_40px_rgba(30,33,80,0.07),0_4px_16px_rgba(184,50,114,0.06)]">
+            <div class="relative aspect-[4/3] w-full rounded-lg overflow-hidden bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD0Mm2DVeW8ZXATMiIhy0HIpjOVhJvHpG1RuWOVvfBSvAG2ljpMxZJe1RVt05RxWD8vOSfS8XjSzKRPfNB_2vhxuSrlvLczxseHkk6JwwQHj3B0FsrR2mu62Zqljo39t9DZm2M5l7fRQTt1RDxskvj5fqiHwdDMniWJNEn9CXh1m_Ru-TrDm4LRei0Sbo_FOXAvpUtQijsoLu8yLLEWFsWrm3HRDGaIBQj2Cq4msRi7LR1iwpZmzXaEOiNr0A" alt="شخص يلوّح بلغة الإشارة المصرية أمام الكاميرا" class="w-full h-full object-cover object-center">
+              <!-- Soft bottom hint pill -->
+              <div class="absolute inset-x-4 bottom-4 flex justify-center">
+                <div class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-surface-card/95 text-on-surface shadow-[0_4px_16px_rgba(30,33,80,0.10)]">
+                  <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">front_hand</span>
+                  <span data-design-text-token="label-md" class="font-body text-label-md">خلّي إيديك ووشك ظاهرين</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- LEFT COLUMN (~40%): Result Card, Confidence, Emotion Chip, Recognized Words -->
+        <div class="flex flex-col justify-between gap-gutter-lg">
+
+          <!-- Result Card + Confidence Bar -->
+          <!-- COMPONENT: card-elevated -->
+          <section data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" aria-label="الكلمة المتعرف عليها" class="rounded-xl bg-surface-card p-6 shadow-[0_12px_36px_rgba(30,33,80,0.06),0_4px_16px_rgba(184,50,114,0.04)] flex flex-col items-center gap-gutter-md text-center">
+            <!-- Status line -->
+            <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-surface-container text-primary">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">graphic_eq</span>
+              <span data-design-text-token="label-sm" class="font-body text-label-sm">جاري التعرف…</span>
+            </div>
+
+            <!-- Very large recognized word (Aref Ruqaa, readable from 1 meter) -->
+            <div class="py-2 flex flex-col items-center gap-1">
+              <p data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg text-on-surface text-balance">صباح الخير</p>
+              <p dir="ltr" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Good morning</p>
+            </div>
+
+            <!-- Confidence Bar -->
+            <div class="w-full flex flex-col gap-2 pt-3 border-t border-outline-variant">
+              <div class="flex items-center justify-between gap-2">
+                <span data-design-text-token="label-md" class="font-body text-label-md text-on-surface tabular-nums">الثقة 92%</span>
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-deep-pink">دقة عالية</span>
+              </div>
+              <div class="w-full h-3 rounded-full bg-surface-container overflow-hidden" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" aria-label="نسبة الثقة 92%">
+                <div class="h-full w-[92%] rounded-full bg-gradient-to-l from-primary via-soft-pink to-deep-pink"></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Small Emotion Chip -->
+          <div class="flex justify-center">
+            <!-- COMPONENT: chip-with-icon -->
+            <button data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" class="inline-flex items-center gap-2 min-h-[40px] px-4 py-2 rounded-full bg-surface-card text-on-surface font-body text-label-md border border-outline-variant shadow-[0_6px_20px_rgba(30,33,80,0.04)]">
+              <span class="material-symbols-outlined text-[18px] text-deep-pink" aria-hidden="true">sentiment_neutral</span>
+              <span data-design-text-token="label-md">المشاعر: محايد</span>
+            </button>
+          </div>
+
+          <!-- "الكلمات" Card -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-xl bg-surface-card p-5 shadow-[0_12px_36px_rgba(30,33,80,0.06),0_4px_16px_rgba(184,50,114,0.04)] flex flex-col gap-gutter-md flex-1">
+            <header class="flex items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">history</span>
+                <h2 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">الكلمات</h2>
+              </div>
+
+              <!-- COMPONENT: button-with-icon -->
+              <button id="clear-words-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-1.5 min-h-[44px] px-4 py-2 rounded-full bg-surface-container-pink text-deep-pink font-body text-label-md hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-pink active:scale-[0.98] transition-transform duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">delete_sweep</span>
+                <span data-design-text-token="label-md">مسح</span>
+              </button>
+            </header>
+
+            <div id="words-list" class="flex flex-wrap gap-2" aria-live="polite">
+              <button data-component-id="chip-action-highlight" data-component-type="chip" data-component-variant="action" type="button" class="inline-flex items-center justify-center min-h-[40px] px-4 py-2 rounded-full bg-surface-container-pink text-deep-pink font-body text-label-md border border-soft-pink"><span data-design-text-token="label-md">صباح الخير</span></button>
+              <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" class="inline-flex items-center justify-center min-h-[40px] px-4 py-2 rounded-full bg-surface-container text-on-surface font-body text-label-md border border-outline-variant"><span data-design-text-token="label-md">أهلاً</span></button>
+              <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" class="inline-flex items-center justify-center min-h-[40px] px-4 py-2 rounded-full bg-surface-container text-on-surface font-body text-label-md border border-outline-variant"><span data-design-text-token="label-md">أخبارك إيه</span></button>
+              <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" class="inline-flex items-center justify-center min-h-[40px] px-4 py-2 rounded-full bg-surface-container text-on-surface font-body text-label-md border border-outline-variant"><span data-design-text-token="label-md">الحمد لله</span></button>
+              <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" class="inline-flex items-center justify-center min-h-[40px] px-4 py-2 rounded-full bg-surface-container text-on-surface font-body text-label-md border border-outline-variant"><span data-design-text-token="label-md">شكراً</span></button>
+              <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" class="inline-flex items-center justify-center min-h-[40px] px-4 py-2 rounded-full bg-surface-container text-on-surface font-body text-label-md border border-outline-variant"><span data-design-text-token="label-md">ممكن مساعدة</span></button>
+              <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" class="inline-flex items-center justify-center min-h-[40px] px-4 py-2 rounded-full bg-surface-container text-on-surface font-body text-label-md border border-outline-variant"><span data-design-text-token="label-md">تفضل</span></button>
+              <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" class="inline-flex items-center justify-center min-h-[40px] px-4 py-2 rounded-full bg-surface-container text-on-surface font-body text-label-md border border-outline-variant"><span data-design-text-token="label-md">مع السلامة</span></button>
+            </div>
+
+            <p id="words-empty" class="hidden font-body text-body-sm text-on-surface-variant text-center py-4">
+              لا توجد كلمات محفوظة حالياً
+            </p>
+          </article>
+
+        </div>
+      </main>
+
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var clearBtn = document.getElementById('clear-words-btn');
+      var wordsList = document.getElementById('words-list');
+      var emptyMsg = document.getElementById('words-empty');
+      if (clearBtn && wordsList && emptyMsg) {
+        clearBtn.addEventListener('click', function () {
+          wordsList.innerHTML = '';
+          wordsList.classList.add('hidden');
+          emptyMsg.classList.remove('hidden');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
